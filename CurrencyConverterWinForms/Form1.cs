@@ -19,7 +19,7 @@ namespace CurrencyConverterWinForms
 
         private void Form1_Load(object sender, EventArgs e)
         {
-            string[] currencies = { "RUB", "USD", "EUR" };
+            string[] currencies = { "RUB", "USD", "EUR", "CNY" };
 
             cmbFrom.Items.Clear();
             cmbTo.Items.Clear();

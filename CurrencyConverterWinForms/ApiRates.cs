@@ -10,8 +10,9 @@ namespace CurrencyConverterWinForms
         private Dictionary<string, double> rates = new Dictionary<string, double>
         {
             { "USD", 1.0 },
-            { "RUB", 82.75 },
-            { "EUR", 0.89 }
+            { "RUB", 82.52 },
+            { "EUR", 0.92 },
+            { "CNY", 6.67 } // новая валюта
         };
 
         public double GetRate(string currencyCode)

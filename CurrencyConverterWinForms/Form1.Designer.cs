@@ -39,32 +39,36 @@
             // 
             // txtAmount
             // 
-            txtAmount.Location = new Point(247, 74);
+            txtAmount.Location = new Point(216, 56);
+            txtAmount.Margin = new Padding(3, 2, 3, 2);
             txtAmount.Name = "txtAmount";
-            txtAmount.Size = new Size(92, 27);
+            txtAmount.Size = new Size(81, 23);
             txtAmount.TabIndex = 0;
             // 
             // cmbFrom
             // 
             cmbFrom.FormattingEnabled = true;
-            cmbFrom.Location = new Point(345, 54);
+            cmbFrom.Location = new Point(302, 40);
+            cmbFrom.Margin = new Padding(3, 2, 3, 2);
             cmbFrom.Name = "cmbFrom";
-            cmbFrom.Size = new Size(114, 28);
+            cmbFrom.Size = new Size(100, 23);
             cmbFrom.TabIndex = 1;
             // 
             // cmbTo
             // 
             cmbTo.FormattingEnabled = true;
-            cmbTo.Location = new Point(345, 93);
+            cmbTo.Location = new Point(302, 70);
+            cmbTo.Margin = new Padding(3, 2, 3, 2);
             cmbTo.Name = "cmbTo";
-            cmbTo.Size = new Size(114, 28);
+            cmbTo.Size = new Size(100, 23);
             cmbTo.TabIndex = 2;
             // 
             // btnConvert
             // 
-            btnConvert.Location = new Point(413, 127);
+            btnConvert.Location = new Point(361, 95);
+            btnConvert.Margin = new Padding(3, 2, 3, 2);
             btnConvert.Name = "btnConvert";
-            btnConvert.Size = new Size(126, 52);
+            btnConvert.Size = new Size(110, 39);
             btnConvert.TabIndex = 3;
             btnConvert.Text = "Рассчитать";
             btnConvert.UseVisualStyleBackColor = true;
@@ -72,9 +76,10 @@
             // 
             // btnSwap
             // 
-            btnSwap.Location = new Point(269, 127);
+            btnSwap.Location = new Point(235, 95);
+            btnSwap.Margin = new Padding(3, 2, 3, 2);
             btnSwap.Name = "btnSwap";
-            btnSwap.Size = new Size(126, 52);
+            btnSwap.Size = new Size(110, 39);
             btnSwap.TabIndex = 4;
             btnSwap.Text = "<->";
             btnSwap.UseVisualStyleBackColor = true;
@@ -83,25 +88,26 @@
             // lblResult
             // 
             lblResult.AutoSize = true;
-            lblResult.Location = new Point(465, 77);
+            lblResult.Location = new Point(407, 58);
             lblResult.Name = "lblResult";
-            lblResult.Size = new Size(109, 20);
+            lblResult.Size = new Size(87, 15);
             lblResult.TabIndex = 5;
             lblResult.Text = "Результат: 0.00";
             // 
             // listHistory
             // 
             listHistory.FormattingEnabled = true;
-            listHistory.Location = new Point(318, 185);
+            listHistory.Location = new Point(278, 139);
+            listHistory.Margin = new Padding(3, 2, 3, 2);
             listHistory.Name = "listHistory";
-            listHistory.Size = new Size(171, 184);
+            listHistory.Size = new Size(150, 139);
             listHistory.TabIndex = 6;
             // 
             // Form1
             // 
-            AutoScaleDimensions = new SizeF(8F, 20F);
+            AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
-            ClientSize = new Size(800, 450);
+            ClientSize = new Size(700, 338);
             Controls.Add(listHistory);
             Controls.Add(lblResult);
             Controls.Add(btnSwap);
@@ -109,8 +115,8 @@
             Controls.Add(cmbTo);
             Controls.Add(cmbFrom);
             Controls.Add(txtAmount);
+            Margin = new Padding(3, 2, 3, 2);
             Name = "Form1";
-            Text = "Form1";
             Load += Form1_Load;
             ResumeLayout(false);
             PerformLayout();
