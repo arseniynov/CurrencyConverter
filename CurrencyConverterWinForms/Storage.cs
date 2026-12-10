@@ -7,21 +7,21 @@ namespace CurrencyConverterWinForms
 {
     public class Storage
     {
-        private string file = "history.txt";
+        private string _filePath = "history.txt";
 
         public void Save(string record)
         {
             try
             {
-                File.AppendAllText(file, $"[{DateTime.Now:yyyy-MM-dd HH:mm:ss}] {record}\r\n");
+                File.AppendAllText(_filePath, $"[{DateTime.Now:yyyy-MM-dd HH:mm:ss}] {record}\r\n");
         }
             catch { }
         }
 
         public string[] Load()
         {
-            if (File.Exists(file))
-                return File.ReadAllLines(file);
+            if (File.Exists(_filePath))
+                return File.ReadAllLines(_filePath);
             return new string[0];
         }
     }

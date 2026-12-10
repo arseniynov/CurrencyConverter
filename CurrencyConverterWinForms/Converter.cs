@@ -7,14 +7,14 @@ namespace CurrencyConverterWinForms
 {
     public class Converter
     {
-        private Storage storage;
+        private Storage _storage;
 
         public Converter(Storage storage)
         {
-            this.storage = storage;
+            this._storage = storage;
         }
 
-        public double Convert(double amount, double rateSource, double rateTarget)
+        public double ConvertAmount(double amount, double rateSource, double rateTarget)
         {
             if (amount <= 0 || rateSource <= 0 || rateTarget <= 0) return 0.0;
 
@@ -24,7 +24,7 @@ namespace CurrencyConverterWinForms
 
         public void SaveToHistory(string text)
         {
-            storage.Save(text);
+            _storage.Save(text);
         }
     }
 }

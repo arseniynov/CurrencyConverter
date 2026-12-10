@@ -7,7 +7,7 @@ namespace CurrencyConverterWinForms
     public class ApiRates
     {
         // Базовые курсы относительно USD для надежной оффлайн-работы
-        private Dictionary<string, double> rates = new Dictionary<string, double>
+        private Dictionary<string, double> _rates = new Dictionary<string, double>
         {
             { "USD", 1.0 },
             { "RUB", 82.52 },
@@ -17,8 +17,8 @@ namespace CurrencyConverterWinForms
 
         public double GetRate(string currencyCode)
         {
-            if (rates.ContainsKey(currencyCode))
-                return rates[currencyCode];
+            if (_rates.ContainsKey(currencyCode))
+                return _rates[currencyCode];
             return 1.0;
         }
     }

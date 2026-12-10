@@ -5,16 +5,16 @@ namespace CurrencyConverterWinForms
 {
     public partial class Form1 : Form
     {
-        private Storage storage;
-        private ApiRates api;
-        private Converter converter;
+        private Storage _storage;
+        private ApiRates _api;
+        private Converter _converter;
 
         public Form1()
         {
             InitializeComponent();
-            storage = new Storage();
-            api = new ApiRates();
-            converter = new Converter(storage);
+            _storage = new Storage();
+            _api = new ApiRates();
+            _converter = new Converter(_storage);
         }
 
         private void Form1_Load(object sender, EventArgs e)
@@ -45,15 +45,15 @@ namespace CurrencyConverterWinForms
             string fromCurr = cmbFrom.SelectedItem?.ToString() ?? "RUB";
             string toCurr = cmbTo.SelectedItem?.ToString() ?? "USD";
 
-            double rateFrom = api.GetRate(fromCurr);
-            double rateTo = api.GetRate(toCurr);
+            double rateFrom = _api.GetRate(fromCurr);
+            double rateTo = _api.GetRate(toCurr);
 
-            double result = converter.Convert(amount, rateFrom, rateTo);
+            double result = _converter.ConvertAmount(amount, rateFrom, rateTo);
             lblResult.Text = $"Результат: {result} {toCurr}";
 
             // Сохраняем в историю
             string record = $"{amount} {fromCurr} = {result} {toCurr}";
-            converter.SaveToHistory(record);
+            _converter.SaveToHistory(record);
             UpdateHistoryList();
         }
 
@@ -68,7 +68,7 @@ namespace CurrencyConverterWinForms
         private void UpdateHistoryList()
         {
             listHistory.Items.Clear();
-            string[] records = storage.Load();
+            string[] records = _storage.Load();
             foreach (var item in records)
             {
                 listHistory.Items.Add(item);
